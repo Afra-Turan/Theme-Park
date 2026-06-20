@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en"></html>
+
+<head>
+<meta charset="UTF-8">
+<title>Eclipse Adventure Park</title>
+
+<link rel="stylesheet" href="style.css">
+<script src="js/script.js" defer></script>
+
+</head>
+
+<body>
+
+<header>
+<h1>Eclipse Adventure Park</h1>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="gallery.html">Gallery</a>
+<a href="contact.html">Contact</a>
+<a href="tickets.html">Book Tickets</a>
+</nav>
+
+<section id="tickets-section">
+
+    <h2>Tickets & Pricing</h2>
+
+    <p class="intro-text">
+        Explore our ticket options including day tickets, online discounts, 
+        and season passes. Whether you're visiting for a single day or planning 
+        multiple trips, we offer great value for families, children, and thrill seekers.
+    </p>
+
+    <!-- DAY TICKETS -->
+    <h3>2‑Day Ticket Prices</h3>
+
+    <table class="ticket-table">
+        <tr>
+            <th>Ticket Type</th>
+            <th>At the Gate</th>
+            <th>Online</th>
+        </tr>
+        <tr>
+            <td>Under 3s</td>
+            <td>£0.00</td>
+            <td>£0.00</td>
+        </tr>
+        <tr>
+            <td>Children (Under 16)</td>
+            <td>£30.00</td>
+            <td>£20.00</td>
+        </tr>
+        <tr>
+            <td>Adults (16+)</td>
+            <td>£40.00</td>
+            <td>£30.00</td>
+        </tr>
+    </table>
+
+    <p class="note">Children under 3 years old do not need a ticket issued.</p>
+
+    <!-- SEASON PASSES -->
+    <h3>Season Pass Prices</h3>
+
+    <table class="ticket-table">
+        <tr>
+            <th>Pass Type</th>
+            <th>Bronze</th>
+            <th>Silver</th>
+            <th>Gold</th>
+        </tr>
+        <tr>
+            <td>Children</td>
+            <td>£125</td>
+            <td>£175</td>
+            <td>£200</td>
+        </tr>
+        <tr>
+            <td>Adults</td>
+            <td>£175</td>
+            <td>£200</td>
+            <td>£300</td>
+        </tr>
+    </table>
+
+    <!-- PASS DETAILS -->
+    <div class="pass-details">
+
+        <h3>Season Pass Information</h3>
+
+        <h4>Bronze Pass</h4>
+        <p>
+            Includes access for over 100 days but excludes all weekends, 
+            half‑term school holidays, special events, and bank holidays.
+        </p>
+
+        <h4>Silver Pass</h4>
+        <p>
+            Fewer exclusion dates but still restricts access during some peak periods, 
+            including all weekends in August, certain special events, and all bank holidays.
+        </p>
+
+        <h4>Gold Pass</h4>
+        <p>
+            Provides the most access with the only exclusion dates being when the park 
+            is closed during November to February.
+        </p>
+
+        <h4>Special Events Surcharge</h4>
+        <p>
+            A £25 surcharge applies to Bronze and Silver pass holders during 
+            Bonfire Night and Halloween events.
+        </p>
+
+        <h4>Opening Months</h4>
+        <p>
+            Eclipse Adventure Park is open from March to November every year.
+        </p>
+
+    </div>
+
+</section>
+
+<section class="ticket-form">
+    <h1>Book Your Tickets</h1>
+    <p>Fill in the form below to secure your tickets for Eclipse Adventure Park.</p>
+
+    <form action="#" method="post">
+
+        <!-- Personal Details -->
+        <div class="form-group">
+            <label for="fullname">Full Name</label>
+            <input type="text" id="fullname" name="fullname" required>
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" required>
+        </div>
+
+        <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" required>
+        </div>
+
+        <!-- Ticket Options -->
+        <div class="form-group">
+            <label for="ticket-type">Ticket Type</label>
+            <select id="ticket-type" name="ticket-type" required>
+                <option value="">Select a ticket</option>
+                <option value="adult">Adult Ticket (£25)</option>
+                <option value="child">Child Ticket (£15)</option>
+                <option value="family">Family Ticket (£60)</option>
+                <option value="vip">VIP Pass (£120)</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="quantity">Number of Tickets</label>
+            <input type="number" id="quantity" name="quantity" min="1" max="10" required>
+        </div>
+
+        <!-- Visit Date -->
+        <div class="form-group">
+            <label for="date">Visit Date</label>
+            <input type="date" id="date" name="date" required>
+        </div>
+
+        <!-- Submit -->
+        <button type="submit" class="btn-submit">Book Tickets</button>
+
+    </form>
+</section>
+
+<div class="nav-buttons">
+    <a href="contact.html" class="nav-btn back-btn">Back</a>
+    <a href="index.html" class="nav-btn next-btn">Next</a>
+</div>
+
+
+
+</body>
+
+
+
+
+
+
+
+
+</head>
+        
